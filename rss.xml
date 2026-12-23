@@ -2,10 +2,10 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Yashodeep Hundiwale — AI Engineer &amp; Builder</title>
-    <link>https://yashodeep.me/</link>
+    <link>https://codewithyasho.github.io/</link>
     <description>Applied AI, multi-agent systems, RAG pipelines, and open-source developer tools by Yashodeep Hundiwale.</description>
     <language>en-us</language>
-    <atom:link href="https://yashodeep.me/rss.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://codewithyasho.github.io/rss.xml" rel="self" type="application/rss+xml" />
 
     <item>
       <title>PolicyGPT - Chrome Extension</title>

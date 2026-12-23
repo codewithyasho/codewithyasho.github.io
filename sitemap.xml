@@ -1,28 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://yashodeep.me/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <loc>https://codewithyasho.github.io/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.00</priority>
   </url>
   <url>
-    <loc>https://yashodeep.me/projects.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <loc>https://codewithyasho.github.io/projects.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://yashodeep.me/experience.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <loc>https://codewithyasho.github.io/experience.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://yashodeep.me/skills.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <loc>https://codewithyasho.github.io/skills.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://yashodeep.me/contact.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <loc>https://codewithyasho.github.io/contact.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://codewithyasho.github.io/YASHODEEP_RESUME_NEW.pdf</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.70</priority>
   </url>
 </urlset>
