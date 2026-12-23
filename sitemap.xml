@@ -1,14 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-    <!-- created with Free Online Sitemap Generator www.xml-sitemaps.com -->
-
-    <url>
-        <loc>https://yashodeep.me/</loc>
-        <lastmod>2026-05-3</lastmod>
-        <priority>1.00</priority>
-    </url>
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://yashodeep.me/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>1.00</priority>
+  </url>
+  <url>
+    <loc>https://yashodeep.me/projects.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://yashodeep.me/experience.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://yashodeep.me/skills.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://yashodeep.me/contact.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.80</priority>
+  </url>
 </urlset>
-

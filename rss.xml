@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Yashodeep Hundiwale — AI Engineer &amp; Builder</title>
+    <link>https://yashodeep.me/</link>
+    <description>Applied AI, multi-agent systems, RAG pipelines, and open-source developer tools by Yashodeep Hundiwale.</description>
+    <language>en-us</language>
+    <atom:link href="https://yashodeep.me/rss.xml" rel="self" type="application/rss+xml" />
+
+    <item>
+      <title>PolicyGPT - Chrome Extension</title>
+      <link>https://github.com/codewithyasho/PolicyGPT</link>
+      <guid>https://github.com/codewithyasho/PolicyGPT</guid>
+      <description>Chrome Extension that uses AI to automatically summarize website policies like Terms &amp; Conditions, Privacy Policies, and Refund Policies.</description>
+    </item>
+    <item>
+      <title>Anuvadak - AI Video Assistant</title>
+      <link>https://github.com/codewithyasho/AnuvadakAI-API</link>
+      <guid>https://github.com/codewithyasho/AnuvadakAI-API</guid>
+      <description>End-to-end solution turning local media files into a clean transcript, structured summary report, and retrieval-augmented Q&amp;A experience.</description>
+    </item>
+    <item>
+      <title>ChatGPT Style AI Chatbot</title>
+      <link>https://github.com/codewithyasho/-ChatGPT-Style-AI-Chatbot</link>
+      <guid>https://github.com/codewithyasho/-ChatGPT-Style-AI-Chatbot</guid>
+      <description>Secure multi-user AI chatbot built with LangGraph featuring user authentication, persistent chat history, tool usage, and data isolation.</description>
+    </item>
+    <item>
+      <title>DBMA - Database Management Agent</title>
+      <link>https://github.com/codewithyasho/DBMA-Database-Management-Agent</link>
+      <guid>https://github.com/codewithyasho/DBMA-Database-Management-Agent</guid>
+      <description>Intelligent Streamlit-based agent allowing users to query and interact with SQLite databases using natural language.</description>
+    </item>
+    <item>
+      <title>RAGify Docs - A Developers Tool</title>
+      <link>https://github.com/codewithyasho/RAGify-Docs</link>
+      <guid>https://github.com/codewithyasho/RAGify-Docs</guid>
+      <description>Transform documentation into an intelligent, queryable RAG knowledge base powered by AI.</description>
+    </item>
+    <item>
+      <title>MeetingfulAI - Meeting Assistant</title>
+      <link>https://github.com/codewithyasho/MeetingfulAI-GUI</link>
+      <guid>https://github.com/codewithyasho/MeetingfulAI-GUI</guid>
+      <description>AI Meeting Assistant that records, transcribes, summarizes, and lets you chat with meetings in real time.</description>
+    </item>
+    <item>
+      <title>Agentic RAG with Voice</title>
+      <link>https://github.com/codewithyasho/AGENTIC_RAG_PIPELINE</link>
+      <guid>https://github.com/codewithyasho/AGENTIC_RAG_PIPELINE</guid>
+      <description>Full Agentic RAG system built with LangChain, FAISS, Streamlit, and voice support.</description>
+    </item>
+    <item>
+      <title>Handwritten PDF Notes Q&amp;A System</title>
+      <link>https://github.com/codewithyasho/OCR_RAG</link>
+      <guid>https://github.com/codewithyasho/OCR_RAG</guid>
+      <description>Local offline document Q&amp;A extracting text from scanned and handwritten PDFs via OCR and Ollama RAG.</description>
+    </item>
+    <item>
+      <title>Stock Market Trading Agent</title>
+      <link>https://github.com/codewithyasho/LANGGRAPH-TUTORIALS/tree/main/stock_market_agent</link>
+      <guid>https://github.com/codewithyasho/LANGGRAPH-TUTORIALS/tree/main/stock_market_agent</guid>
+      <description>LangGraph AI agent for stock trading insights with Human-in-the-Loop (HITL) transaction confirmations.</description>
+    </item>
+    <item>
+      <title>Resume Analyzer</title>
+      <link>https://github.com/codewithyasho/LANGGRAPH-TUTORIALS/blob/main/Resume_analyzer/app.py</link>
+      <guid>https://github.com/codewithyasho/LANGGRAPH-TUTORIALS/blob/main/Resume_analyzer/app.py</guid>
+      <description>LangGraph-powered resume analyzer extracting structured insights for hiring managers.</description>
+    </item>
+    <item>
+      <title>AIVerse - Multi-AI Agent Platform</title>
+      <link>https://github.com/codewithyasho/AiVERSE/</link>
+      <guid>https://github.com/codewithyasho/AiVERSE/</guid>
+      <description>Compare responses from 6 AI models simultaneously including DeepSeek, OpenAI GPT, Google Gemini, Meta Llama, and Alibaba Qwen.</description>
+    </item>
+    <item>
+      <title>YouTube Video Summarizer</title>
+      <link>https://github.com/codewithyasho/yt-rag</link>
+      <guid>https://github.com/codewithyasho/yt-rag</guid>
+      <description>Instant summaries and Q&amp;A for YouTube videos powered by Retrieval-Augmented Generation.</description>
+    </item>
+    <item>
+      <title>AI-Powered Software Builder</title>
+      <link>https://github.com/codewithyasho/Software_Agent</link>
+      <guid>https://github.com/codewithyasho/Software_Agent</guid>
+      <description>Autonomous software agent that plans, architects, and generates complete project structures from natural language.</description>
+    </item>
+    <item>
+      <title>Document Summarizer and QnA</title>
+      <link>https://github.com/codewithyasho/docs-summarizer</link>
+      <guid>https://github.com/codewithyasho/docs-summarizer</guid>
+      <description>PDF summarization and Q&amp;A application leveraging LangChain, Groq LLM, and FAISS vector store.</description>
+    </item>
+  </channel>
+</rss>

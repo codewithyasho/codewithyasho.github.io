@@ -2,1052 +2,433 @@
 <html lang="en">
 
 <head>
-	<title>Yashodeep Hundiwale | AI Engineer Portfolio | Data Scientist</title>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yashodeep Hundiwale | AI Engineer &amp; Builder</title>
 
-	<link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+  <meta name="description"
+    content="Yashodeep Hundiwale is an AI Engineer and Computer Engineering student specializing in multi-agent workflows, RAG systems, and applied machine learning." />
+  <meta name="keywords"
+    content="Yashodeep Hundiwale, codewithyasho, AI Engineer, Data Scientist, Machine Learning, RAG Systems, LangChain, LangGraph, CrewAI, FastAPI, Pune" />
+  <meta name="author" content="Yashodeep Hundiwale" />
 
-	<link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
-	<link rel="stylesheet" href="css/animate.css">
+  <meta property="og:title" content="Yashodeep Hundiwale | AI Engineer" />
+  <meta property="og:description" content="Applied AI, agentic systems, and RAG. Always building." />
+  <meta property="og:url" content="https://yashodeep.me/" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
 
-	<link rel="stylesheet" href="css/owl.carousel.min.css">
-	<link rel="stylesheet" href="css/owl.theme.default.min.css">
-	<link rel="stylesheet" href="css/magnific-popup.css">
+  <link rel="icon" type="image/png" href="./images/favicon.png" />
+  <link rel="apple-touch-icon" href="./images/favicon.png" />
+  <link rel="alternate" type="application/rss+xml" title="Yashodeep Hundiwale RSS Feed" href="./rss.xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Lora:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/editorial.css" />
 
-	<link rel="stylesheet" href="css/aos.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Yashodeep Hundiwale",
+      "url": "https://yashodeep.me/",
+      "jobTitle": "AI Engineer",
+      "sameAs": [
+        "https://www.linkedin.com/in/yashodeep-hundiwale-609029280/",
+        "https://github.com/codewithyasho",
+        "https://x.com/Yashodeep_2006"
+      ]
+    }
+  </script>
 
-	<link rel="stylesheet" href="css/ionicons.min.css">
-	<link rel="stylesheet" href="css/chatbot.css">
-	<link rel="stylesheet" href="css/flaticon.css">
-	<link rel="stylesheet" href="css/icomoon.css">
-	<link rel="stylesheet" href="css/style.css">
-	<link rel="shortcut icon" type="image/x-icon" href="./images/favicon.ico">
-	<link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
-
-
-	<meta name="description"
-		content="Yashodeep Hundiwale is an AI Engineer and Data Science student specializing in Machine Learning, RAG systems, and AI automation. Explore projects, skills, and experience.">
-
-	<meta name="keywords"
-		content="Yashodeep Hundiwale, AI Engineer, Data Scientist, Machine Learning, Python Developer, RAG Systems, Portfolio, Projects, Skills, Experience, AI Automation, LLMs, LangChain, CrewAI, PostgreSQL, VectorDB, FastAPI, Flask, Django, AI Workflows, Prompt Engineering, Computer Science Student, Pune, Maharashtra">
-
-	<meta name="author" content="Yashodeep Hundiwale">
-
-
-	<!-- Open Graph (for sharing) -->
-	<meta property="og:title" content="Yashodeep Hundiwale | AI Engineer">
-	<meta property="og:description" content="AI Engineer portfolio with ML, RAG, and AI projects">
-	<meta property="og:url" content="https://yashodeep.me/">
-	<meta property="og:type" content="website">
-
-	<meta name="twitter:card" content="summary_large_image">
-
-
-
-	<style>
-		/*======================================
-//--//-->   ABOUT
-======================================*/
-
-		.about-mf .box-shadow-full {
-			padding-top: 4rem;
-			padding-bottom: 4rem;
-		}
-
-		.about-mf .about-img {
-			margin-bottom: 2rem;
-		}
-
-		.about-mf .about-img img {
-			margin-left: 10px;
-		}
-
-
-		.skill-mf .progress {
-			/* background-color: #cde1f8; */
-			margin: .5rem 0 1.2rem 0;
-			border-radius: 0;
-			height: .7rem;
-		}
-
-		.skill-mf .progress .progress-bar {
-			height: .7rem;
-			background-color: #ffbd39;
-		}
-
-
-		/* Animation styles */
-		#typing-animation {
-			position: relative;
-			font-size: 30px;
-			font-weight: bold;
-			color: rgb(255, 255, 255);
-			overflow: hidden;
-			white-space: nowrap;
-			animation: typing 3s steps(20, end) infinite;
-		}
-
-		#typing-animation:before {
-			content: "";
-			/* position: absolute; */
-			top: 0;
-			left: 0;
-			width: 0;
-			height: 100%;
-			background-color: #ccc;
-			animation: typing-cursor 0.5s ease-in-out infinite;
-		}
-
-		@keyframes typing {
-			from {
-				width: 0;
-			}
-
-			to {
-				width: 100%;
-			}
-		}
-
-		@keyframes typing-cursor {
-			from {
-				width: 5px;
-			}
-
-			to {
-				width: 0;
-			}
-		}
-
-
-		/* project image zoom effect */
-
-		.zoom-effect {
-			overflow: hidden;
-			transition: transform 0.3s ease-out;
-		}
-
-		.zoom-effect:hover {
-			transform: scale(1.1);
-		}
-
-		.top-shree-symbol {
-			position: absolute;
-			top: 10px;
-			left: 50%;
-			transform: translateX(-50%);
-			font-size: 1.5rem;
-			font-weight: 400;
-			line-height: 1;
-			color: #FF9900;
-			z-index: 5;
-			pointer-events: none;
-			text-shadow: 0 0 12px rgba(255, 189, 57, 0.35);
-		}
-
-		.ftco-navbar-light {
-			top: 10px;
-		}
-
-		.ftco-navbar-light.scrolled {
-			top: 0;
-		}
-
-		@media (max-width: 991.98px) {
-			.top-shree-symbol {
-				top: 10px;
-				font-size: 1.5rem;
-			}
-
-			.ftco-navbar-light {
-				top: 20px;
-			}
-		}
-	</style>
-
-
-	<script type="application/ld+json">
-		{
-		"@context": "https://schema.org",
-		"@type": "Person",
-		"name": "Yashodeep Hundiwale",
-		"url": "https://yashodeep.me/",
-		"jobTitle": "AI Engineer",
-		"sameAs": [
-			"https://www.linkedin.com/in/yashodeep-hundiwale-609029280/",
-			"https://github.com/codewithyasho"
-		]
-		}
-	</script>
-
-
-
-	<!-- Cloudflare Web Analytics -->
-	<script defer src='https://static.cloudflareinsights.com/beacon.min.js'
-		data-cf-beacon='{"token": "aa34aff3d38d4908b0d66ef3e7505368"}'></script>
-
-	<!-- End Cloudflare Web Analytics -->
-
+  <!-- Cloudflare Web Analytics -->
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js"
+    data-cf-beacon='{"token": "aa34aff3d38d4908b0d66ef3e7505368"}'></script>
 </head>
 
-<body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
-	<div class="top-shree-symbol" aria-hidden="true">श्री</div>
-
-
-	<nav class="navbar navbar-expand-lg navbar-dark ftco_navbar ftco-navbar-light site-navbar-target" id="ftco-navbar">
-		<div class="container">
-			<a class="navbar-brand" href="#">codewithyasho</a>
-			<button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" type="button" data-toggle="collapse"
-				data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
-				<span class="oi oi-menu"></span> Menu
-			</button>
-
-			<div class="collapse navbar-collapse" id="ftco-nav">
-				<ul class="navbar-nav nav ml-auto">
-					<li class="nav-item"><a href="#home-section" class="nav-link"><span>Home</span></a></li>
-					<li class="nav-item"><a href="#about-section" class="nav-link"><span>About</span></a></li>
-					<li class="nav-item"><a href="#experience-section" class="nav-link"><span>Experience</span></a></li>
-					<li class="nav-item"><a href="#project-section" class="nav-link"><span>Projects</span></a></li>
-					<li class="nav-item"><a href="#contact-section" class="nav-link"><span>Contact</span></a></li>
-				</ul>
-			</div>
-		</div>
-	</nav>
-	<section id="home-section" class="hero">
-		<div class="home-slider  owl-carousel">
-			<div class="slider-item ">
-				<div class="overlay"></div>
-				<div class="container">
-					<div class="row d-md-flex no-gutters slider-text align-items-end justify-content-end"
-						data-scrollax-parent="true">
-						<div class="one-third js-fullheight order-md-last img"
-							style="background-image:url(images/main-bg2.png);">
-							<div class="overlay"></div>
-						</div>
-						<div class="one-forth d-flex  align-items-center ftco-animate"
-							data-scrollax=" properties: { translateY: '70%' }">
-							<div class="text">
-								<span class="subheading">Hey There!</span>
-								<h1 class="mb-4 mt-3">I'm <span>Yashodeep Hundiwale</span></h1>
-
-								<!-- Element to contain animated typing -->
-								<span id="typing-animation"></span>
-
-								<script>
-
-									// Initialize the typing animation
-									const typingAnimationElement = document.getElementById('typing-animation');
-
-									// Create an array of typing text
-									const typingTexts = [
-										'AI Engineer ',
-										'Data Science Enthusiast ',
-										'Building Agentic Systems ',
-
-									];
-
-									// Create a function to display the typing animation for a given text
-									function playTypingAnimation(text) {
-										// Loop through each character and add it to the element
-										for (let i = 0; i < text.length; i++) {
-											setTimeout(() => {
-												typingAnimationElement.textContent += text[i];
-											}, i * 200); // Increase the delay to slow down the typing animation
-										}
-
-										// Once the animation is complete, reset the text and start over
-										setTimeout(() => {
-											typingAnimationElement.textContent = '';
-											playTypingAnimation(typingTexts[(typingTexts.indexOf(text) + 1) % typingTexts.length]);
-										}, text.length * 200);
-									}
-
-									// Start the typing animation loop
-									playTypingAnimation(typingTexts[0]);
-
-								</script>
-
-								<br>
-								<br>
-								<h2>A Student</h2>
-								<!-- <h2 class="d-flex" style="margin-bottom: 0">With over 5 years of experience</h2> -->
-								<br>
-								<p><a href="https://www.linkedin.com/in/yashodeep-hundiwale-609029280/"
-										class="btn btn-primary py-3 px-4" target="_blank">LinkedIn</a>
-									<a href="#project-section" class="btn btn-white btn-outline-white py-3 px-4">My
-										works</a>
-								</p>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-
-
-
-	<section class="ftco-about img ftco-section ftco-no-pb" id="about-section">
-		<div class="container">
-			<div class="row">
-				<div class="row d-flex align-items-stretch">
-					<!-- <div class="row d-flex"> -->
-					<div class="col-md-6 col-lg-5 d-flex">
-						<div class="img-about img d-flex align-items-stretch">
-							<div class="overlay">
-								<div class="row">
-									<!-- <div class="col-sm-6 col-md-5">
-										<div class="about-img">
-											<img src="images/aboutme.png" class="img-fluid rounded b-shadow-a" alt="">
-										</div>
-									</div> -->
-									<!-- Details next to profile image -->
-									<div class="col-sm-6 col-md-7">
-										<div class="about-info">
-											<p><span class="title-s">Age: </span> <span>21</span></p>
-											<p><span class="title-s">Job Role: </span> <span>AI Engineer</span></p>
-											<p><span class="title-s">Experience: </span> <span>1 Year</span>
-											</p>
-											<p><span class="title-s">Address: </span> <span>Pune, Maharashtra</span>
-											</p>
-										</div>
-									</div>
-								</div>
-
-								<div class="skill-mf">
-									<p class="title-s">Skills</p>
-									<span>LangChain</span> <span class="pull-right">95%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 95%;"
-											aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
-									</div>
-
-									<span>LangGraph</span> <span class="pull-right">85%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 85%"
-											aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-									</div>
-
-									<span>Crewai</span> <span class="pull-right">90%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 90%"
-											aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-									</div>
-
-									<span>AutoGen</span> <span class="pull-right">85%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 85%"
-											aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-									</div>
-
-									<span>Retrieval-Augmented Generation (RAG)</span> <span
-										class="pull-right">98%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 98%"
-											aria-valuenow="98" aria-valuemin="0" aria-valuemax="100"></div>
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-
-					<div class="col-md-6 col-lg-7 pl-lg-5 pb-5">
-						<div class="row justify-content-start pb-3">
-							<div class="col-md-12 heading-section ftco-animate">
-
-								<h1 class="big">About</h1>
-								<h2 class="mb-4">About Me</h2>
-
-								<p>I am a Computer Science student passionate about Artificial Intelligence, Data
-									Science, and intelligent automation systems with extensive experience architecting
-									multi-agent systems and Agentic AI Workflows using LLMs like GPT-4o and Llama.
-									Expert in building high-impact RAG Systems to drive significant development
-									efficiency and Accuracy. Led Generative AI
-									Projects.</p>
-								<ul class="about-info mt-4 px-md-0 px-2">
-
-									<li class="d-flex"><span>Profile:</span> <span>AI Engineer &amp; Data Science</span>
-									</li>
-
-									<li class="d-flex"><span>Education:</span> <span>Pursuing Bachelor of
-											Engineering</span></li>
-
-									<li class="d-flex"><span>Databases:</span> <span>MySQL, PostgreSQL, MongoDB,
-											VectorDB (FAISS, Chroma, DataStax Astra, PineCone)</span></li>
-
-									<li class="d-flex"><span>Backend:</span> <span>Python, FastAPI, Flask, RESTful APIs,
-											Django</span></li>
-
-									<li class="d-flex"><span>Language:</span> <span>Marathi, English, Hindi</span></li>
-
-									<li class="d-flex"><span>Interest:</span> <span>Coding, Reading, Exploring</span>
-									</li>
-
-								</ul>
-							</div>
-						</div>
-
-
-						<div class="counter-wrap ftco-animate d-flex mt-md-3">
-							<div class="text">
-								<p class="mb-4">
-									<span class="number" data-number="50">0</span> <span>+</span>
-									<span>&nbsp; Projects completed</span>
-								</p>
-
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-
-
-
-
-	<section class="ftco-section ftco-no-pb" id="resume-section">
-		<div class="container">
-			<div class="row justify-content-center pb-5">
-				<div class="col-md-10 heading-section text-center ftco-animate">
-					<h1 class="big big-2">Resume</h1>
-					<h2 class="mb-4">Resume</h2>
-					<p>AI Engineer & Data Scientist</p>
-					<p><a href="https://drive.google.com/file/d/1DZtT_vyEKuqteZjtRzQxUYUYYtHjIEVR/view?usp=sharing"
-							class="btn btn-primary py-3 px-4" target="_blank">Resume</a></p>
-				</div>
-			</div>
-
-			<div class="row" id="experience-section">
-				<h1 class="big-4">Experience</h1>
-				<div class="underline"></div>
-			</div>
-			<br>
-
-			<div class="row">
-				<div class="col-md-6">
-					<div class="resume-wrap ftco-animate">
-						<span class="date">Feb 2026 - Present</span>
-						<h2>AI Engineer</h2>
-						<span class="position">Aekovera, </span>
-						<span class="mt-4">Pune</span>
-						<p class="mt-4">
-						<ul>
-							<li>Designed and deployed an "SEO Automation AI Agent" to build a dedicated SEO funnel for
-								CPG founders and 20+ global suppliers.</li>
-
-							<li>Architected a multi-agent system using frameworks like CrewAI and LangGraph, leveraging
-								RAG and a suite of LLMs (GPT-4o, Llama models) for high-value SEO automation (content
-								generation, keyword research, and on-page optimization).</li>
-
-							<li>Optimized agent performance and user experience through Prompt Engineering (zero-shot,
-								one-shot, & few-shot prompting) to ensure accuracy and relevance of generated content.
-							</li>
-
-							<!-- <li>Streamlined deployment using AWS (EC2) for scalability and utilized PostgreSQL for
-								efficient data storage and DataStax Astra DB for retrieval.</li> -->
-
-						</ul>
-						</p>
-					</div>
-
-				</div>
-
-				<div class="col-md-6">
-					<div class="resume-wrap ftco-animate">
-						<span class="date">Oct 2025 - Jan 2026</span>
-						<h2>AI/ML Intern</h2>
-						<span class="position">AI MUMIN LABS, </span>
-						<span class="mt-4">Pune</span>
-						<p class="mt-4">
-						<ul>
-							<li>Successfully completed 5 out of 5 assigned Data Science/Machine Learning projects during
-								the 3-month
-								internship, demonstrating proficiency in Python and Machine Learning.</li>
-
-							<li>Applied Natural Language Processing (NLP) and Generative AI techniques in 2 projects,
-								utilizing tools like
-								LangChain and OpenAI.</li>
-
-							<li>Developed machine learning models by implementing algorithms like XGBoost, Random
-								Forest,
-								Logistic Regression, and KNN.</li>
-						</ul>
-						</p>
-					</div>
-
-				</div>
-			</div>
-
-			<br>
-			<br>
-
-			<div class="row">
-				<h1 class="big-4">Education</h1>
-				<div class="underline"></div>
-			</div>
-			<br>
-
-			<div class="row">
-				<div class="col-md-6">
-					<div class="resume-wrap ftco-animate">
-						<span class="date">2024 - Pursuing</span>
-						<h2>Bachelor of Engineering in Computer Science</h2>
-						<span class="position">Genba Sopanrao Moze College of Engineering, Pune</span>
-						<!-- <p class="mt-4">Pursuing</p> -->
-					</div>
-				</div>
-
-				<div class="col-md-6">
-					<div class="resume-wrap ftco-animate">
-						<span class="date">2022-2024</span>
-						<h2>Higher Secondary School</h2>
-						<span class="position">Fergusson College Pune</span>
-						<p class="mt-4">Grade: First class distinction.</p>
-					</div>
-				</div>
-			</div>
-
-			<!-- <div class="row justify-content-center mt-5">
-				<div class="col-md-6 text-center ftco-animate">
-					<p><a href="#" class="btn btn-primary py-4 px-5">Download CV</a></p>
-				</div>
-			</div> -->
-
-		</div>
-	</section>
-
-
-	<!-- PROJECTS SECTION -->
-
-	<section class="ftco-section" id="project-section">
-		<div class="container">
-			<div class="row justify-content-center mb-5 pb-5">
-				<div class="col-md-7 heading-section text-center ftco-animate">
-					<h1 class="big big-2">Projects</h1>
-					<h2 class="mb-4">Projects</h2>
-					<p>Here Are The Top 3 Projects & More.</p>
-				</div>
-			</div>
-			<div class="row d-flex">
-
-
-
-				<!-- PROJECT -1 -->
-				<div class="col-md-4 d-flex ftco-animate">
-					<div class="blog-entry justify-content-end">
-						<a href="https://github.com/codewithyasho/PolicyGPT" target="_blank"
-							class="block-20 zoom-effect" style="background-image: url('images/project_-1.png');">
-						</a>
-						<div class="text mt-3 float-right d-block">
-
-							<h3 class="heading"><a href="https://github.com/codewithyasho/PolicyGPT"
-									target="_blank">PolicyGPT - Chrome Extension</a></h3>
-							<p>Chrome Extension that uses AI to automatically summarize the boring website
-								policies like Terms & Conditions, Privacy Policies, Refund Policies and more.
-							</p>
-							<p><a href="PolicyGPT-main.zip" class="btn btn-white btn-outline-white py-2 px-2"
-									download="PolicyGPT-main.zip">Download</a></p>
-						</div>
-					</div>
-				</div>
-
-
-
-				<!-- PROJECT 0 -->
-				<div class="col-md-4 d-flex ftco-animate">
-					<div class="blog-entry justify-content-end">
-						<a href="https://github.com/codewithyasho/AnuvadakAI-API" target="_blank"
-							class="block-20 zoom-effect" style="background-image: url('images/project_0.png');">
-						</a>
-						<div class="text mt-3 float-right d-block">
-
-							<h3 class="heading"><a href="https://github.com/codewithyasho/AnuvadakAI-API"
-									target="_blank">Anuvadak - AI Video Assistant</a></h3>
-							<p>An end-to-end solution that turns local media files into a clean
-								transcript, a structured summary report, and a retrieval-augmented Q&A experience.
-							</p>
-							<p><a href="https://codewithyasho.github.io/AnuvadakAI-UI/"
-									class="btn btn-white btn-outline-white py-2 px-2" target="_blank">Live Demo</a></p>
-						</div>
-					</div>
-				</div>
-
-
-				<!-- PROJECT 1 -->
-				<div class="col-md-4 d-flex ftco-animate">
-					<div class="blog-entry justify-content-end">
-						<a href="https://github.com/codewithyasho/-ChatGPT-Style-AI-Chatbot" target="_blank"
-							class="block-20 zoom-effect" style="background-image: url('images/project_1.png');">
-						</a>
-						<div class="text mt-3 float-right d-block">
-
-							<h3 class="heading"><a href="https://github.com/codewithyasho/-ChatGPT-Style-AI-Chatbot"
-									target="_blank">ChatGPT
-									Style AI Chatbot</a></h3>
-							<p>A secure, multi-user AI chatbot built with LangGraph. Features
-								include user authentication, persistent chat history, intelligent tool usage, and
-								complete data isolation between users.
-							</p>
-							<p><a href="https://chat-gpt-bot.streamlit.app/"
-									class="btn btn-white btn-outline-white py-2 px-2" target="_blank">Live Demo</a></p>
-						</div>
-					</div>
-				</div>
-
-
-
-
-			</div>
-			<br>
-			<!-- added justify-content-center to center align the last two projects -->
-
-
-			<div class="row d-flex justify-content-center">
-
-				<!-- PROJECT 2 -->
-
-				<div class="col-md-4 d-flex ftco-animate">
-					<div class="blog-entry justify-content-end">
-						<a href="https://github.com/codewithyasho/DBMA-Database-Management-Agent" target="_blank"
-							class="block-20 zoom-effect" style="background-image: url('images/project_4.png');">
-						</a>
-						<div class="text mt-3 float-right d-block">
-
-							<h3 class="heading"><a
-									href="https://github.com/codewithyasho/DBMA-Database-Management-Agent"
-									target="_blank">DBMA - Database Management Agent
-								</a></h3>
-							<p>Database Management Agent is an intelligent Streamlit-based application that allows users
-								to interact with SQLite databases using natural language.</p>
-
-							<p><a href="https://dbma-agent.streamlit.app/"
-									class="btn btn-white btn-outline-white py-2 px-2" target="_blank">Live Demo</a></p>
-						</div>
-					</div>
-				</div>
-
-				<!-- PROJECT 3 -->
-
-				<div class="col-md-4 d-flex ftco-animate">
-					<div class="blog-entry justify-content-end">
-						<a href="https://github.com/codewithyasho/RAGify-Docs" target="_blank"
-							class="block-20 zoom-effect" style="background-image: url('images/project_10.png');">
-						</a>
-						<div class="text mt-3 float-right d-block">
-
-							<h3 class="heading"><a href="https://github.com/codewithyasho/RAGify-Docs"
-									target="_blank">RAGify Docs - A
-									Developers Tool</a></h3>
-
-							<p>Transform any documentation into an intelligent, queryable knowledge base powered by AI
-								and RAG. Reading 100+ pages to find answers.
-							</p>
-
-							<p><a href="https://ragify-docs.streamlit.app/"
-									class="btn btn-white btn-outline-white py-2 px-2" target="_blank">Live Demo</a></p>
-						</div>
-					</div>
-				</div>
-
-
-				<!-- PROJECT 3.5 -->
-				<div class="col-md-4 d-flex ftco-animate">
-					<div class="blog-entry justify-content-end">
-						<a href="https://github.com/codewithyasho/MeetingfulAI-GUI" target="_blank"
-							class="block-20 zoom-effect" style="background-image: url('images/project3.5.png');">
-						</a>
-						<div class="text mt-3 float-right d-block">
-
-							<h3 class="heading"><a href="https://github.com/codewithyasho/MeetingfulAI-GUI"
-									target="_blank">MeetingfulAI - Meeting Assistant</a></h3>
-							<p>The AI Meeting Assistant that records, transcribes, summarizes, and lets you chat with
-								your meetings in real time.</p>
-						</div>
-					</div>
-				</div>
-
-
-				<!-- PROJECT 4 -->
-				<div class="col-md-4 d-flex ftco-animate">
-					<div class="blog-entry justify-content-end">
-						<a href="https://github.com/codewithyasho/AGENTIC_RAG_PIPELINE" target="_blank"
-							class="block-20 zoom-effect" style="background-image: url('images/project_2.png');">
-						</a>
-						<div class="text mt-3 float-right d-block">
-
-							<h3 class="heading"><a href="https://github.com/codewithyasho/AGENTIC_RAG_PIPELINE"
-									target="_blank">Agentic RAG with Voice</a></h3>
-							<p>A full Agentic RAG system built with LangChain, FAISS, Streamlit, and voice support.
-								Production-style architecture. Real Agentic RAG, not hardcoded logic</p>
-						</div>
-					</div>
-				</div>
-
-				<!-- PROJECT 5 -->
-
-				<div class="col-md-4 d-flex ftco-animate">
-					<div class="blog-entry justify-content-end">
-						<a href="https://github.com/codewithyasho/OCR_RAG" target="_blank" class="block-20 zoom-effect"
-							style="background-image: url('images/project_5.png');">
-						</a>
-						<div class="text mt-3 float-right d-block">
-
-							<h3 class="heading"><a href="https://github.com/codewithyasho/OCR_RAG"
-									target="_blank">Handwritten
-									PDF Notes Q&A System</a></h3>
-							<p>A local, offline document question-answering system that extracts text from
-								scanned/handwritten PDFs using OCR and answers questions using a Retrieval-Augmented
-								Generation (RAG) pipeline powered by local LLMs via Ollama.</p>
-						</div>
-					</div>
-				</div>
-
-				<!-- PROJECT 6 -->
-
-				<div class="col-md-4 d-flex ftco-animate">
-					<div class="blog-entry justify-content-end">
-						<a href="https://github.com/codewithyasho/LANGGRAPH-TUTORIALS/tree/main/stock_market_agent"
-							target="_blank" class="block-20 zoom-effect"
-							style="background-image: url('images/project_6.png');">
-						</a>
-						<div class="text mt-3 float-right d-block">
-
-							<h3 class="heading"><a
-									href="https://github.com/codewithyasho/LANGGRAPH-TUTORIALS/tree/main/stock_market_agent"
-									target="_blank">Stock
-									Market Trading Agent</a></h3>
-
-							<p>A production-ready AI agent built with LangGraph that helps users make informed stock
-								trading decisions with Human-in-the-Loop (HITL) confirmations for all transactions.</p>
-
-							<p><a href="https://share-agent.streamlit.app/"
-									class="btn btn-white btn-outline-white py-2 px-2" target="_blank">Live Demo</a></p>
-						</div>
-					</div>
-				</div>
-
-
-				<!-- PROJECT 7 -->
-
-				<div class="col-md-4 d-flex ftco-animate">
-					<div class="blog-entry justify-content-end">
-						<a href="https://github.com/codewithyasho/LANGGRAPH-TUTORIALS/blob/main/Resume_analyzer/app.py"
-							target="_blank" class="block-20 zoom-effect"
-							style="background-image: url('images/project_7.png');">
-						</a>
-						<div class="text mt-3 float-right d-block">
-
-							<h3 class="heading"><a
-									href="https://github.com/codewithyasho/LANGGRAPH-TUTORIALS/blob/main/Resume_analyzer/app.py"
-									target="_blank">Resume Analyzer</a></h3>
-
-							<p>A resume analyzer built with LangGraph that can parse and analyze resumes to extract key
-								information and provide insights for hiring managers.</p>
-
-							<p><a href="https://resume-0.streamlit.app/"
-									class="btn btn-white btn-outline-white py-2 px-2" target="_blank">Live Demo</a></p>
-						</div>
-					</div>
-				</div>
-
-
-				<!-- PROJECT 8 -->
-
-				<div class="col-md-4 d-flex ftco-animate">
-					<div class="blog-entry justify-content-end">
-						<a href="https://github.com/codewithyasho/AiVERSE/" target="_blank" class="block-20 zoom-effect"
-							style="background-image: url('images/project_8.png');">
-						</a>
-						<div class="text mt-3 float-right d-block">
-
-							<h3 class="heading"><a href="https://github.com/codewithyasho/AiVERSE/"
-									target="_blank">AIVerse - Multi-AI Agent Platform</a></h3>
-
-							<p>Get intelligent responses from 6 different AI models simultaneously! Compare perspectives
-								from DeepSeek, OpenAI GPT, Google Gemini, Meta Llama and Alibaba Qwen
-								- all in one unified interface.</p>
-
-							<p><a href="https://aiverse-ai.streamlit.app/"
-									class="btn btn-white btn-outline-white py-2 px-2" target="_blank">Live Demo</a></p>
-						</div>
-					</div>
-				</div>
-
-
-				<!-- PROJECT 9 -->
-
-				<div class="col-md-4 d-flex ftco-animate">
-					<div class="blog-entry justify-content-end">
-						<a href="https://github.com/codewithyasho/yt-rag" target="_blank" class="block-20 zoom-effect"
-							style="background-image: url('images/project_9.png');">
-						</a>
-						<div class="text mt-3 float-right d-block">
-
-							<h3 class="heading"><a href="https://github.com/codewithyasho/yt-rag"
-									target="_blank">YouTube Video Summarizer</a></h3>
-
-							<p>Get instant summaries and ask questions about any YouTube video content using advanced
-								RAG (Retrieval Augmented Generation) technology.</p>
-
-							<p><a href="https://yt-rag.streamlit.app/" class="btn btn-white btn-outline-white py-2 px-2"
-									target="_blank">Live Demo</a></p>
-						</div>
-					</div>
-				</div>
-
-
-				<!-- PROJECT 10 -->
-
-				<div class="col-md-4 d-flex ftco-animate">
-					<div class="blog-entry">
-						<a href="https://github.com/codewithyasho/Software_Agent" target="_blank"
-							class="block-20 zoom-effect" style="background-image: url('images/project_3.png');">
-						</a>
-						<div class="text mt-3 float-right d-block">
-
-							<h3 class="heading"><a href="https://github.com/codewithyasho/Software_Agent"
-									target="_blank">AI-Powered
-									Software Builder</a></h3>
-							<p>A Software That Builds Software. Simply describe what you want to build, and watch as the
-								AI plans, architects, and codes your entire project structure.</p>
-						</div>
-					</div>
-				</div>
-
-
-				<!-- PROJECT 11 -->
-
-				<div class="col-md-4 d-flex ftco-animate">
-					<div class="blog-entry justify-content-end">
-						<a href="https://github.com/codewithyasho/docs-summarizer" target="_blank"
-							class="block-20 zoom-effect" style="background-image: url('images/project_11.png');">
-						</a>
-						<div class="text mt-3 float-right d-block">
-
-							<h3 class="heading"><a href="https://github.com/codewithyasho/docs-summarizer"
-									target="_blank">Document Summarizer and QnA</a></h3>
-
-							<p>An intelligent document processing application that leverages LangChain, Groq LLM, and
-								FAISS vector store to provide document summarization and question-answering capabilities
-								for PDF files.</p>
-
-							<p><a href="https://docs-summarizer-qna.streamlit.app/"
-									class="btn btn-white btn-outline-white py-2 px-2" target="_blank">Live Demo</a></p>
-						</div>
-					</div>
-				</div>
-
-
-
-			</div>
-		</div>
-	</section>
-
-
-	<!-- Projects section END -->
-
-
-
-	<section class="ftco-section ftco-no-pt ftco-no-pb ftco-counter img" id="section-counter">
-		<div class="container">
-			<div class="row d-md-flex align-items-center">
-				<div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-					<div class="block-18">
-						<div class="text">
-							<strong class="number" data-number="20">0</strong>
-							<span>Achievements</span>
-						</div>
-					</div>
-				</div>
-				<div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-					<div class="block-18">
-						<div class="text">
-							<strong class="number" data-number="50">0</strong>
-							<span>Projects</span>
-						</div>
-					</div>
-				</div>
-				<div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-					<div class="block-18">
-						<div class="text">
-							<strong class="number" data-number="15">0</strong>
-							<span>Hackathons</span>
-						</div>
-					</div>
-				</div>
-				<div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-					<div class="block-18">
-						<div class="text">
-							<strong class="number" data-number="500">0</strong>
-							<span>Cups of coffee</span>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-
-		<div class="ftco-section ftco-hireme img margin-top" style="background-image: url(images/bg_1.jpg)">
-			<!-- <div class="container"> -->
-			<div class="row justify-content-center">
-				<div class="col-md-7 ftco-animate text-center">
-					<h2>More projects on<span> Github </span> </h2>
-					<div class="heading">
-						<h4> I love to solve business problems &amp; uncover hidden data stories </h4>
-						<br>
-						<p><a href="https://github.com/codewithyasho" target="_blank"
-								class="btn btn-primary py-3 px-5">GitHub</a></p>
-					</div>
-				</div>
-			</div>
-			<!-- </div> -->
-		</div>
-	</section>
-
-
-
-	<section class="ftco-section contact-section ftco-no-pb" id="contact-section">
-		<div class="container">
-			<div class="row justify-content-center mb-5 pb-3">
-				<div class="col-md-7 heading-section text-center ftco-animate">
-					<h1 class="big big-2">Contact</h1>
-					<h2 class="mb-4">Contact Me</h2>
-					<p>Below are the details to reach out to me!</p>
-				</div>
-			</div>
-
-			<div class="row d-flex contact-info mb-5">
-				<div class="col-md-6 col-lg-3 d-flex ftco-animate">
-					<div class="align-self-stretch box p-4 text-center">
-						<div class="icon d-flex align-items-center justify-content-center">
-							<span class="icon-map-signs"></span>
-						</div>
-						<h3 class="mb-4">Address</h3>
-						<p>Pune, Maharashtra, India</p>
-					</div>
-				</div>
-				<div class="col-md-6 col-lg-3 d-flex ftco-animate">
-					<div class="align-self-stretch box p-4 text-center">
-						<div class="icon d-flex align-items-center justify-content-center">
-							<span class="icon-phone2"></span>
-						</div>
-						<h3 class="mb-4">Contact Number</h3>
-						<p><a href="tel://8605060204">+918605060204</a></p>
-					</div>
-				</div>
-				<div class="col-md-6 col-lg-3 d-flex ftco-animate">
-					<div class="align-self-stretch box p-4 text-center">
-						<div class="icon d-flex align-items-center justify-content-center">
-							<span class="icon-paper-plane"></span>
-						</div>
-						<h3 class="mb-4">Email Address</h3>
-						<p><a href="mailto:yashodeephundiwale@gmail.com">yashodeephundiwale@gmail.com</a></p>
-					</div>
-				</div>
-				<div class="col-md-6 col-lg-3 d-flex ftco-animate">
-					<div class="align-self-stretch box p-4 text-center">
-						<div class="icon d-flex align-items-center justify-content-center">
-							<span class="icon-globe"></span>
-						</div>
-						<h3 class="mb-4">Download Resume</h3>
-						<p><a href="YASHODEEP_RESUME_NEW.pdf" download="YASHODEEP_RESUME_NEW.pdf" target="_blank">Click
-								Here</a></p>
-					</div>
-				</div>
-
-				<div class="container">
-					<br>
-					<br>
-					<!-- <div class="row justify-content-center">
-				<div class="col-md-7 ftco-animate text-center">
-					<h2>Have a<span> Question?  </span> <a href="https://forms.gle/uLaTShUKXraAvHJ77" class="btn btn-primary py-3 px-5">Click Here</a> </h2>
-				</div>
-			</div> -->
-					<!-- <br> -->
-					<ul class="ftco-footer-social list-unstyled d-flex justify-content-center align-items-center mb-0">
-						<li class="ftco-animate normal-txt">Find me on </li>
-
-						<li class="ftco-animate"><a
-								href="https://www.linkedin.com/in/yashodeep-hundiwale-609029280/"><span
-									class="icon-linkedin"></span></a></li>
-
-						<li class="ftco-animate"><a href="https://x.com/Yashodeep_2006"><span
-									class="icon-twitter"></span></a></li>
-
-						<li class="ftco-animate"><a href="https://www.instagram.com/yashodeep.me/"><span
-									class="icon-instagram"></span></a></li>
-
-
-					</ul>
-					<br>
-				</div>
-			</div>
-	</section>
-
-
-
-
-	<footer class="ftco-footer ftco-section">
-		<div class="container">
-			<div class="row">
-				<div class="col-md-12 text-center">
-
-					<p><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-						Copyright &copy;
-						<script>document.write(new Date().getFullYear());</script> yashodeep.me | All Rights Reserved
-					</p>
-				</div>
-			</div>
-		</div>
-	</footer>
-
-
-	<!-- loader -->
-	<div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px">
-			<circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee" />
-			<circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10"
-				stroke="#F96D00" />
-		</svg></div>
-
-	<!-- Chatbot Button -->
-	<div id="chatbot-btn">
-		<svg viewBox="0 -960 960 960" width="20" height="20" fill="currentColor">
-			<path
-				d="M160-360q-50 0-85-35t-35-85q0-50 35-85t85-35v-80q0-33 23.5-56.5T240-760h120q0-50 35-85t85-35q50 0 85 35t35 85h120q33 0 56.5 23.5T800-680v80q50 0 85 35t35 85q0 50-35 85t-85 35v160q0 33-23.5 56.5T720-120H240q-33 0-56.5-23.5T160-200v-160Z" />
-		</svg>
-		ASK AI
-	</div>
-
-	<!-- Chatbot Container -->
-	<div id="chatbot-container" class="hidden">
-		<div class="chat-header">
-			<span><b>Ask About Me</b></span>
-			<button id="close-chat">✖</button>
-		</div>
-
-		<div id="chat-body"></div>
-
-		<div class="chat-input">
-			<input type="text" id="user-input" placeholder="Type a message..." />
-			<button id="send-btn"><b>Send</b></button>
-		</div>
-	</div>
-
-	<script src="js/jquery.min.js"></script>
-	<script src="js/jquery-migrate-3.0.1.min.js"></script>
-	<script src="js/popper.min.js"></script>
-	<script src="js/bootstrap.min.js"></script>
-	<script src="js/jquery.easing.1.3.js"></script>
-	<script src="js/jquery.waypoints.min.js"></script>
-	<script src="js/jquery.stellar.min.js"></script>
-	<script src="js/owl.carousel.min.js"></script>
-	<script src="js/jquery.magnific-popup.min.js"></script>
-	<script src="js/aos.js"></script>
-	<script src="js/jquery.animateNumber.min.js"></script>
-	<script src="js/scrollax.min.js"></script>
-	<script src="js/chatbot.js"></script>
-	<script src="js/main.js"></script>
-
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="site-brand">Yashodeep Hundiwale</a>
+
+      <div class="header-shree" aria-hidden="true">
+        <img src="images/shree.svg" alt="" class="top-shree-svg" />
+      </div>
+
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="YASHODEEP_RESUME_NEW.pdf" target="_blank" rel="noopener" class="nav-resume-pill">Resume ↗</a>
+          </li>
+        </ul>
+      </nav>
+
+      <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-expanded="false"
+        aria-controls="mobile-drawer">
+        <span>Menu</span>
+        <span aria-hidden="true">☰</span>
+      </button>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer">
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="YASHODEEP_RESUME_NEW.pdf" target="_blank" rel="noopener">Resume ↗</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <h1 class="hero-title">Hey, I am Yashodeep</h1>
+            <p class="hero-tagline">applied ai, agentic systems, and rag. always building.</p>
+
+            <div class="hero-bio">
+              <p>
+                I am an AI Engineer and Computer Engineering student from Pune, India, passionate about
+                applied AI, retrieval systems, and intelligent automation. Currently, I work as an AI
+                Engineer at <a href="experience.html" class="inline-link">Aekovera</a>, where I designed and
+                deployed an SEO Automation AI Agent for CPG founders and 20+ global suppliers—architecting
+                multi-agent workflows with <a href="skills.html" class="inline-link">CrewAI</a>,
+                <a href="skills.html" class="inline-link">LangGraph</a>, RAG, GPT-4o, and Llama models on
+                AWS EC2 backed by PostgreSQL and DataStax Astra DB.
+              </p>
+
+              <p>
+                I also build open-source developer tools and AI agents—including
+                <a href="https://github.com/codewithyasho/PolicyGPT" target="_blank" rel="noopener"
+                  class="inline-link">PolicyGPT</a>, a Chrome extension that summarizes website Terms &amp;
+                Privacy Policies automatically, and
+                <a href="https://github.com/codewithyasho/AnuvadakAI-API" target="_blank" rel="noopener"
+                  class="inline-link">Anuvadak</a>, which turns local media files into clean transcripts,
+                structured reports, and retrieval-augmented Q&amp;A.
+              </p>
+
+              <p>
+                Previously, I interned as an AI/ML Intern at <a href="experience.html" class="inline-link">AI
+                  Mumin Labs</a>, where I completed 5 out of 5 assigned Data Science and Machine Learning
+                projects—applying NLP and Generative AI with LangChain and OpenAI alongside classical ML
+                models including XGBoost, Random Forest, Logistic Regression, and KNN.
+              </p>
+
+              <p>
+                I build a lot of <a href="projects.html" class="inline-link">side projects</a>—over 50
+                completed across 15+ hackathons and 20+ achievements. Highlights include
+                <a href="https://github.com/codewithyasho/AiVERSE/" target="_blank" rel="noopener"
+                  class="inline-link">AIVerse</a> (comparing 6 LLMs simultaneously),
+                <a href="https://github.com/codewithyasho/RAGify-Docs" target="_blank" rel="noopener"
+                  class="inline-link">RAGify Docs</a>,
+                <a href="https://github.com/codewithyasho/DBMA-Database-Management-Agent" target="_blank" rel="noopener"
+                  class="inline-link">DBMA</a> (natural-language SQLite agent),
+                <a href="https://github.com/codewithyasho/MeetingfulAI-GUI" target="_blank" rel="noopener"
+                  class="inline-link">MeetingfulAI</a>, and a local offline
+                <a href="https://github.com/codewithyasho/OCR_RAG" target="_blank" rel="noopener"
+                  class="inline-link">Handwritten PDF OCR-RAG</a> powered by Ollama.
+              </p>
+
+              <p>
+                On the engineering side, my core stack centers on Python, FastAPI, Flask, Django, and vector
+                search engines including FAISS, Chroma, DataStax Astra, and Pinecone—alongside PostgreSQL,
+                MySQL, MongoDB, Docker, and MLOps pipelines. You can inspect the complete
+                <a href="skills.html" class="inline-link">skills &amp; tech stack</a>.
+              </p>
+
+              <p>
+                I am pursuing my Bachelor of Engineering in Computer Engineering at Genba Sopanrao Moze
+                College of Engineering, Pune, after completing HSC in Science with First Class Distinction
+                at Fergusson College, Pune. Explore <a href="projects.html" class="inline-link">all 14
+                  featured projects</a>, read my <a href="experience.html" class="inline-link">experience &amp;
+                  education</a>, or view my
+                <a href="https://drive.google.com/file/d/1DZtT_vyEKuqteZjtRzQxUYUYYtHjIEVR/view?usp=sharing"
+                  target="_blank" rel="noopener" class="inline-link">resume</a>.
+              </p>
+
+              <p>
+                Always happy to connect and talk about agentic AI, RAG architectures, or building new
+                products—find me on <a href="https://github.com/codewithyasho" target="_blank" rel="noopener"
+                  class="inline-link">GitHub</a>,
+                <a href="https://www.linkedin.com/in/yashodeep-hundiwale-609029280/" target="_blank" rel="noopener"
+                  class="inline-link">LinkedIn</a>,
+                <a href="https://x.com/Yashodeep_2006" target="_blank" rel="noopener" class="inline-link">X</a>,
+                or <a href="contact.html" class="inline-link">reach out directly</a>.
+              </p>
+            </div>
+
+            <div class="social-pills hero-social-pills" aria-label="Social links">
+              <a href="https://github.com/codewithyasho" target="_blank" rel="noopener" class="social-pill">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.11.79-.25.79-.55v-2.14c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                <span>GitHub</span>
+              </a>
+              <a href="https://www.linkedin.com/in/yashodeep-hundiwale-609029280/" target="_blank" rel="noopener" class="social-pill">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+                <span>LinkedIn</span>
+              </a>
+              <a href="https://x.com/Yashodeep_2006" target="_blank" rel="noopener" class="social-pill">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                <span>X (Twitter)</span>
+              </a>
+              <a href="https://www.instagram.com/yashodeep.me/" target="_blank" rel="noopener" class="social-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                <span>Instagram</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-portrait-col">
+            <div class="sticker-wrap">
+              <img src="images/main-bg2.png" alt="Yashodeep Hundiwale portrait" class="sticker-photo" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="explore-section">
+      <div class="container">
+        <div class="explore-head">
+          <h2 class="explore-title">Explore Work &amp; Engineering</h2>
+          <p class="explore-subtitle">Everything I build, architect, and experiment with in the open.</p>
+        </div>
+
+        <div class="bento-grid">
+          <a href="projects.html" class="bento-card">
+            <div>
+              <div class="bento-top">
+                <span class="bento-tag">Open Source</span>
+                <span class="bento-count">14</span>
+              </div>
+              <h3 class="bento-card-title">Projects</h3>
+              <p class="bento-card-desc">
+                Multi-agent systems, RAG pipelines, Chrome extensions, and full-stack AI developer tools.
+              </p>
+            </div>
+            <div class="bento-foot">
+              <span>View projects</span>
+              <span class="bento-arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+
+          <a href="experience.html" class="bento-card">
+            <div>
+              <div class="bento-top">
+                <span class="bento-tag">Work History</span>
+                <span class="bento-count">2</span>
+              </div>
+              <h3 class="bento-card-title">Experience</h3>
+              <p class="bento-card-desc">
+                AI Engineer at Aekovera and former AI/ML Intern at AI Mumin Labs delivering production ML &amp; GenAI.
+              </p>
+            </div>
+            <div class="bento-foot">
+              <span>View experience</span>
+              <span class="bento-arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+
+          <a href="skills.html" class="bento-card">
+            <div>
+              <div class="bento-top">
+                <span class="bento-tag">Tech Stack</span>
+                <span class="bento-count">6+</span>
+              </div>
+              <h3 class="bento-card-title">Skills &amp; Tools</h3>
+              <p class="bento-card-desc">
+                LangChain, LangGraph, CrewAI, AutoGen, VectorDBs, FastAPI, PostgreSQL, and AWS EC2.
+              </p>
+            </div>
+            <div class="bento-foot">
+              <span>View stack</span>
+              <span class="bento-arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+
+          <a href="experience.html" class="bento-card">
+            <div>
+              <div class="bento-top">
+                <span class="bento-tag">Track Record</span>
+                <span class="bento-count">50+</span>
+              </div>
+              <h3 class="bento-card-title">Milestones &amp; Hackathons</h3>
+              <p class="bento-card-desc">
+                50+ completed projects, 15+ hackathons, and 20+ achievements across AI and backend engineering.
+              </p>
+            </div>
+            <div class="bento-foot">
+              <span>View milestones</span>
+              <span class="bento-arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+
+          <a href="YASHODEEP_RESUME_NEW.pdf" target="_blank" rel="noopener" class="bento-card">
+            <div>
+              <div class="bento-top">
+                <span class="bento-tag">Credentials</span>
+                <span class="bento-count">PDF</span>
+              </div>
+              <h3 class="bento-card-title">Resume &amp; Education</h3>
+              <p class="bento-card-desc">
+                B.E. in Computer Engineering in Pune, HSC Distinction at Fergusson College, and full CV.
+              </p>
+            </div>
+            <div class="bento-foot">
+              <span>Open resume</span>
+              <span class="bento-arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+
+          <a href="contact.html" class="bento-card">
+            <div>
+              <div class="bento-top">
+                <span class="bento-tag">Collaborate</span>
+                <span class="bento-count">Pune</span>
+              </div>
+              <h3 class="bento-card-title">Contact &amp; Inquiries</h3>
+              <p class="bento-card-desc">
+                Open to AI engineering roles, applied LLM collaborations, and interesting technical conversations.
+              </p>
+            </div>
+            <div class="bento-foot">
+              <span>Get in touch</span>
+              <span class="bento-arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="activity-section" id="github-activity">
+      <div class="container">
+        <div class="activity-head">
+          <div>
+            <span class="activity-kicker">ACTIVITY</span>
+            <p class="activity-subtitle">
+              GitHub contributions over the last year on
+              <a href="https://github.com/codewithyasho" target="_blank" rel="noopener"
+                class="inline-link">@codewithyasho</a>.
+            </p>
+          </div>
+          <span id="gh-total-badge" class="activity-total">Loading activity...</span>
+        </div>
+
+        <div class="activity-card">
+          <div class="gh-scroll-wrap">
+            <div class="gh-chart-inner">
+              <div id="gh-months" class="gh-months" aria-hidden="true"></div>
+              <div id="gh-grid" class="gh-grid" role="img"
+                aria-label="GitHub contributions heatmap over the last year"></div>
+            </div>
+          </div>
+
+          <div class="gh-footer">
+            <div class="gh-legend" aria-hidden="true">
+              <span>less</span>
+              <span class="gh-cell" data-level="0"></span>
+              <span class="gh-cell" data-level="1"></span>
+              <span class="gh-cell" data-level="2"></span>
+              <span class="gh-cell" data-level="3"></span>
+              <span class="gh-cell" data-level="4"></span>
+              <span>more</span>
+            </div>
+            <span id="gh-hover-info" class="gh-hover-info">Hover or tap a square to inspect</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4 class="footer-col-title">Work &amp; Writing</h4>
+          <ul class="footer-list">
+            <li><a href="projects.html">Projects <span class="footer-item-sub">Open-source</span></a></li>
+            <li><a href="experience.html">Experience <span class="footer-item-sub">Timeline</span></a></li>
+            <li><a href="skills.html">Skills <span class="footer-item-sub">AI &amp; Stack</span></a></li>
+            <li><a href="YASHODEEP_RESUME_NEW.pdf" target="_blank" rel="noopener">Resume <span class="footer-item-sub">PDF</span></a></li>
+            <li>
+              <a href="rss.xml" target="_blank" rel="noopener" class="footer-rss-link">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg>
+                <span>RSS Feed</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Flagship Projects</h4>
+          <ul class="footer-list">
+            <li><a href="https://github.com/codewithyasho/PolicyGPT" target="_blank" rel="noopener">PolicyGPT <span class="footer-item-sub">↗</span></a></li>
+            <li><a href="https://github.com/codewithyasho/AnuvadakAI-API" target="_blank" rel="noopener">Anuvadak AI <span class="footer-item-sub">↗</span></a></li>
+            <li><a href="https://github.com/codewithyasho/AiVERSE/" target="_blank" rel="noopener">AIVerse <span class="footer-item-sub">↗</span></a></li>
+            <li><a href="https://github.com/codewithyasho/RAGify-Docs" target="_blank" rel="noopener">RAGify Docs <span class="footer-item-sub">↗</span></a></li>
+            <li><a href="projects.html" class="footer-rss-link">View all 14 →</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Ecosystem</h4>
+          <ul class="footer-list">
+            <li><a href="https://github.com/codewithyasho/DBMA-Database-Management-Agent" target="_blank" rel="noopener">DBMA Agent <span class="footer-item-sub">↗</span></a></li>
+            <li><a href="https://github.com/codewithyasho/MeetingfulAI-GUI" target="_blank" rel="noopener">MeetingfulAI <span class="footer-item-sub">↗</span></a></li>
+            <li><a href="https://github.com/codewithyasho/AGENTIC_RAG_PIPELINE" target="_blank" rel="noopener">Agentic Voice RAG <span class="footer-item-sub">↗</span></a></li>
+            <li><a href="https://github.com/codewithyasho/OCR_RAG" target="_blank" rel="noopener">Handwritten OCR-RAG <span class="footer-item-sub">↗</span></a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">About &amp; Contact</h4>
+          <ul class="footer-list">
+            <li><a href="index.html">About Yashodeep</a></li>
+            <li><a href="contact.html">Contact &amp; Inquiries</a></li>
+            <li><a href="https://drive.google.com/file/d/1DZtT_vyEKuqteZjtRzQxUYUYYtHjIEVR/view?usp=sharing" target="_blank" rel="noopener">Resume (Google Drive) <span class="footer-item-sub">↗</span></a></li>
+            <li><a href="mailto:yashodeephundiwale@gmail.com">Email Me</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-meta-note">
+        Built and maintained by <strong>Yashodeep Hundiwale</strong> (<strong>yashodeep.me</strong>) · AI Engineer &amp; Computer Engineering Student · Pune, Maharashtra, India.
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="current-year">2026</span> Yashodeep Hundiwale.</span>
+        <div class="social-pills" aria-label="Footer social links">
+          <a href="https://github.com/codewithyasho" target="_blank" rel="noopener" class="social-pill">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.11.79-.25.79-.55v-2.14c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+            <span>GitHub</span>
+          </a>
+          <a href="https://www.linkedin.com/in/yashodeep-hundiwale-609029280/" target="_blank" rel="noopener" class="social-pill">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+            <span>LinkedIn</span>
+          </a>
+          <a href="https://x.com/Yashodeep_2006" target="_blank" rel="noopener" class="social-pill">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            <span>X</span>
+          </a>
+          <a href="https://www.instagram.com/yashodeep.me/" target="_blank" rel="noopener" class="social-pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            <span>Instagram</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/editorial.js"></script>
 </body>
 
 </html>

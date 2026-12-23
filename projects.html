@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | Yashodeep Hundiwale</title>
+
+  <meta name="description"
+    content="Explore 14+ AI, RAG, multi-agent, and developer tool projects built by Yashodeep Hundiwale." />
+  <link rel="icon" type="image/png" href="./images/favicon.png" />
+  <link rel="apple-touch-icon" href="./images/favicon.png" />
+  <link rel="alternate" type="application/rss+xml" title="Yashodeep Hundiwale RSS Feed" href="./rss.xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Lora:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/editorial.css" />
+
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js"
+    data-cf-beacon='{"token": "aa34aff3d38d4908b0d66ef3e7505368"}'></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="site-brand">Yashodeep Hundiwale</a>
+
+      <div class="header-shree" aria-hidden="true">
+        <img src="images/shree.svg" alt="" class="top-shree-svg" />
+      </div>
+
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html" class="active">Projects</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="YASHODEEP_RESUME_NEW.pdf" target="_blank" rel="noopener" class="nav-resume-pill">Resume ↗</a>
+          </li>
+        </ul>
+      </nav>
+
+      <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-expanded="false"
+        aria-controls="mobile-drawer">
+        <span>Menu</span>
+        <span aria-hidden="true">☰</span>
+      </button>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="YASHODEEP_RESUME_NEW.pdf" target="_blank" rel="noopener">Resume ↗</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1 class="page-title">Projects</h1>
+        <p class="page-subtitle">agentic workflows, rag pipelines, developer tools, and full-stack ai apps.</p>
+        <div class="page-header-actions">
+          <a href="https://github.com/codewithyasho" target="_blank" rel="noopener" class="btn btn-yellow">GitHub
+            Profile ↗</a>
+          <span class="btn btn-outline" style="cursor:default;">Showing <span id="projects-count">14</span> of 14
+            projects</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" style="border-top: none;">
+      <div class="container">
+        <div class="projects-controls">
+          <div class="filter-pills" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-pill active" data-filter="all">All (14)</button>
+            <button type="button" class="filter-pill" data-filter="agents">Agentic AI</button>
+            <button type="button" class="filter-pill" data-filter="rag">RAG &amp; Docs</button>
+            <button type="button" class="filter-pill" data-filter="tools">Developer Tools</button>
+            <button type="button" class="filter-pill" data-filter="live">Live Demo</button>
+          </div>
+
+          <div class="search-box">
+            <input type="search" id="project-search" class="search-input"
+              placeholder="Search projects (e.g. LangGraph, RAG)..." aria-label="Search projects" />
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- 1: PolicyGPT -->
+          <article class="project-card" data-category="tools">
+            <a href="https://github.com/codewithyasho/PolicyGPT" target="_blank" rel="noopener" class="project-thumb">
+              <img src="images/project_-1.png" alt="PolicyGPT Chrome Extension" loading="lazy" />
+            </a>
+            <div class="project-body">
+              <span class="project-tag">Developer Tool · Chrome Extension</span>
+              <h2 class="project-title">
+                <a href="https://github.com/codewithyasho/PolicyGPT" target="_blank" rel="noopener">PolicyGPT - Chrome
+                  Extension</a>
+              </h2>
+              <p class="project-desc">
+                Chrome Extension that uses AI to automatically summarize website policies like Terms &amp; Conditions,
+                Privacy Policies, Refund Policies, and more.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/codewithyasho/PolicyGPT" target="_blank" rel="noopener"
+                  class="chip-link">GitHub ↗</a>
+                <a href="PolicyGPT-main.zip" download="PolicyGPT-main.zip" class="chip-link chip-link-accent">Download
+                  .zip ↓</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2: Anuvadak -->
+          <article class="project-card" data-category="rag live">
+            <a href="https://github.com/codewithyasho/AnuvadakAI-API" target="_blank" rel="noopener"
+              class="project-thumb">
+              <img src="images/project_0.png" alt="Anuvadak AI Video Assistant" loading="lazy" />
+            </a>
+            <div class="project-body">
+              <span class="project-tag">RAG Systems · Media AI</span>
+              <h2 class="project-title">
+                <a href="https://github.com/codewithyasho/AnuvadakAI-API" target="_blank" rel="noopener">Anuvadak - AI
+                  Video Assistant</a>
+              </h2>
+              <p class="project-desc">
+                An end-to-end solution that turns local media files into a clean transcript, a structured summary
+                report, and a retrieval-augmented Q&amp;A experience.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/codewithyasho/AnuvadakAI-API" target="_blank" rel="noopener"
+                  class="chip-link">GitHub ↗</a>
+                <a href="https://codewithyasho.github.io/AnuvadakAI-UI/" target="_blank" rel="noopener"
+                  class="chip-link chip-link-accent">Live Demo ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3: ChatGPT Style AI Chatbot -->
+          <article class="project-card" data-category="agents live">
+            <a href="https://github.com/codewithyasho/-ChatGPT-Style-AI-Chatbot" target="_blank" rel="noopener"
+              class="project-thumb">
+              <img src="images/project_1.png" alt="ChatGPT Style AI Chatbot" loading="lazy" />
+            </a>
+            <div class="project-body">
+              <span class="project-tag">Agentic AI · LangGraph</span>
+              <h2 class="project-title">
+                <a href="https://github.com/codewithyasho/-ChatGPT-Style-AI-Chatbot" target="_blank"
+                  rel="noopener">ChatGPT Style AI Chatbot</a>
+              </h2>
+              <p class="project-desc">
+                A secure, multi-user AI chatbot built with LangGraph featuring user authentication, persistent chat
+                history, intelligent tool usage, and complete user data isolation.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/codewithyasho/-ChatGPT-Style-AI-Chatbot" target="_blank" rel="noopener"
+                  class="chip-link">GitHub ↗</a>
+                <a href="https://chat-gpt-bot.streamlit.app/" target="_blank" rel="noopener"
+                  class="chip-link chip-link-accent">Live Demo ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4: DBMA -->
+          <article class="project-card" data-category="agents tools live">
+            <a href="https://github.com/codewithyasho/DBMA-Database-Management-Agent" target="_blank" rel="noopener"
+              class="project-thumb">
+              <img src="images/project_4.png" alt="DBMA Database Management Agent" loading="lazy" />
+            </a>
+            <div class="project-body">
+              <span class="project-tag">Agentic AI · SQL Tool</span>
+              <h2 class="project-title">
+                <a href="https://github.com/codewithyasho/DBMA-Database-Management-Agent" target="_blank"
+                  rel="noopener">DBMA - Database Management Agent</a>
+              </h2>
+              <p class="project-desc">
+                Intelligent Streamlit-based application that allows users to inspect, query, and interact with SQLite
+                databases using natural language.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/codewithyasho/DBMA-Database-Management-Agent" target="_blank" rel="noopener"
+                  class="chip-link">GitHub ↗</a>
+                <a href="https://dbma-agent.streamlit.app/" target="_blank" rel="noopener"
+                  class="chip-link chip-link-accent">Live Demo ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5: RAGify Docs -->
+          <article class="project-card" data-category="rag tools live">
+            <a href="https://github.com/codewithyasho/RAGify-Docs" target="_blank" rel="noopener" class="project-thumb">
+              <img src="images/project_10.png" alt="RAGify Docs" loading="lazy" />
+            </a>
+            <div class="project-body">
+              <span class="project-tag">RAG &amp; Docs · Developer Tool</span>
+              <h2 class="project-title">
+                <a href="https://github.com/codewithyasho/RAGify-Docs" target="_blank" rel="noopener">RAGify Docs - A
+                  Developers Tool</a>
+              </h2>
+              <p class="project-desc">
+                Transform any documentation into an intelligent, queryable knowledge base powered by AI and RAG instead
+                of reading 100+ pages to find answers.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/codewithyasho/RAGify-Docs" target="_blank" rel="noopener"
+                  class="chip-link">GitHub ↗</a>
+                <a href="https://ragify-docs.streamlit.app/" target="_blank" rel="noopener"
+                  class="chip-link chip-link-accent">Live Demo ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6: MeetingfulAI -->
+          <article class="project-card" data-category="rag tools">
+            <a href="https://github.com/codewithyasho/MeetingfulAI-GUI" target="_blank" rel="noopener"
+              class="project-thumb">
+              <img src="images/project3.5.png" alt="MeetingfulAI Meeting Assistant" loading="lazy" />
+            </a>
+            <div class="project-body">
+              <span class="project-tag">RAG &amp; Docs · Productivity</span>
+              <h2 class="project-title">
+                <a href="https://github.com/codewithyasho/MeetingfulAI-GUI" target="_blank" rel="noopener">MeetingfulAI
+                  - Meeting Assistant</a>
+              </h2>
+              <p class="project-desc">
+                AI Meeting Assistant that records, transcribes, summarizes, and lets you chat with your meetings in
+                real time.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/codewithyasho/MeetingfulAI-GUI" target="_blank" rel="noopener"
+                  class="chip-link">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7: Agentic RAG with Voice -->
+          <article class="project-card" data-category="agents rag">
+            <a href="https://github.com/codewithyasho/AGENTIC_RAG_PIPELINE" target="_blank" rel="noopener"
+              class="project-thumb">
+              <img src="images/project_2.png" alt="Agentic RAG with Voice" loading="lazy" />
+            </a>
+            <div class="project-body">
+              <span class="project-tag">Agentic AI · RAG Pipeline</span>
+              <h2 class="project-title">
+                <a href="https://github.com/codewithyasho/AGENTIC_RAG_PIPELINE" target="_blank" rel="noopener">Agentic
+                  RAG with Voice</a>
+              </h2>
+              <p class="project-desc">
+                Full Agentic RAG system built with LangChain, FAISS, Streamlit, and voice support—production-style
+                architecture with autonomous retrieval decisions.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/codewithyasho/AGENTIC_RAG_PIPELINE" target="_blank" rel="noopener"
+                  class="chip-link">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 8: Handwritten PDF Notes Q&A -->
+          <article class="project-card" data-category="rag">
+            <a href="https://github.com/codewithyasho/OCR_RAG" target="_blank" rel="noopener" class="project-thumb">
+              <img src="images/project_5.png" alt="Handwritten PDF Notes Q&A System" loading="lazy" />
+            </a>
+            <div class="project-body">
+              <span class="project-tag">RAG &amp; Docs · Local Ollama</span>
+              <h2 class="project-title">
+                <a href="https://github.com/codewithyasho/OCR_RAG" target="_blank" rel="noopener">Handwritten PDF Notes
+                  Q&amp;A System</a>
+              </h2>
+              <p class="project-desc">
+                Local, offline document Q&amp;A system that extracts text from scanned or handwritten PDFs using OCR
+                and answers questions via RAG powered by local LLMs in Ollama.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/codewithyasho/OCR_RAG" target="_blank" rel="noopener"
+                  class="chip-link">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 9: Stock Market Trading Agent -->
+          <article class="project-card" data-category="agents live">
+            <a href="https://github.com/codewithyasho/LANGGRAPH-TUTORIALS/tree/main/stock_market_agent" target="_blank"
+              rel="noopener" class="project-thumb">
+              <img src="images/project_6.png" alt="Stock Market Trading Agent" loading="lazy" />
+            </a>
+            <div class="project-body">
+              <span class="project-tag">Agentic AI · HITL LangGraph</span>
+              <h2 class="project-title">
+                <a href="https://github.com/codewithyasho/LANGGRAPH-TUTORIALS/tree/main/stock_market_agent"
+                  target="_blank" rel="noopener">Stock Market Trading Agent</a>
+              </h2>
+              <p class="project-desc">
+                Production-ready AI agent built with LangGraph helping users make informed stock trading decisions with
+                Human-in-the-Loop (HITL) confirmations for every transaction.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/codewithyasho/LANGGRAPH-TUTORIALS/tree/main/stock_market_agent"
+                  target="_blank" rel="noopener" class="chip-link">GitHub ↗</a>
+                <a href="https://share-agent.streamlit.app/" target="_blank" rel="noopener"
+                  class="chip-link chip-link-accent">Live Demo ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 10: Resume Analyzer -->
+          <article class="project-card" data-category="agents tools live">
+            <a href="https://github.com/codewithyasho/LANGGRAPH-TUTORIALS/blob/main/Resume_analyzer/app.py"
+              target="_blank" rel="noopener" class="project-thumb">
+              <img src="images/project_7.png" alt="Resume Analyzer" loading="lazy" />
+            </a>
+            <div class="project-body">
+              <span class="project-tag">Agentic AI · LangGraph</span>
+              <h2 class="project-title">
+                <a href="https://github.com/codewithyasho/LANGGRAPH-TUTORIALS/blob/main/Resume_analyzer/app.py"
+                  target="_blank" rel="noopener">Resume Analyzer</a>
+              </h2>
+              <p class="project-desc">
+                Resume analyzer built with LangGraph that parses and evaluates resumes to extract key insights and
+                structured assessments for hiring managers.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/codewithyasho/LANGGRAPH-TUTORIALS/blob/main/Resume_analyzer/app.py"
+                  target="_blank" rel="noopener" class="chip-link">GitHub ↗</a>
+                <a href="https://resume-0.streamlit.app/" target="_blank" rel="noopener"
+                  class="chip-link chip-link-accent">Live Demo ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 11: AIVerse -->
+          <article class="project-card" data-category="agents live">
+            <a href="https://github.com/codewithyasho/AiVERSE/" target="_blank" rel="noopener" class="project-thumb">
+              <img src="images/project_8.png" alt="AIVerse Multi-AI Agent Platform" loading="lazy" />
+            </a>
+            <div class="project-body">
+              <span class="project-tag">Agentic AI · Multi-LLM</span>
+              <h2 class="project-title">
+                <a href="https://github.com/codewithyasho/AiVERSE/" target="_blank" rel="noopener">AIVerse - Multi-AI
+                  Agent Platform</a>
+              </h2>
+              <p class="project-desc">
+                Get intelligent responses from 6 different AI models simultaneously—compare perspectives from DeepSeek,
+                OpenAI GPT, Google Gemini, Meta Llama, and Alibaba Qwen in one unified interface.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/codewithyasho/AiVERSE/" target="_blank" rel="noopener"
+                  class="chip-link">GitHub ↗</a>
+                <a href="https://aiverse-ai.streamlit.app/" target="_blank" rel="noopener"
+                  class="chip-link chip-link-accent">Live Demo ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 12: YouTube Video Summarizer -->
+          <article class="project-card" data-category="rag live">
+            <a href="https://github.com/codewithyasho/yt-rag" target="_blank" rel="noopener" class="project-thumb">
+              <img src="images/project_9.png" alt="YouTube Video Summarizer" loading="lazy" />
+            </a>
+            <div class="project-body">
+              <span class="project-tag">RAG &amp; Docs · YouTube AI</span>
+              <h2 class="project-title">
+                <a href="https://github.com/codewithyasho/yt-rag" target="_blank" rel="noopener">YouTube Video
+                  Summarizer</a>
+              </h2>
+              <p class="project-desc">
+                Get instant summaries and ask questions about any YouTube video content using Retrieval-Augmented
+                Generation (RAG) technology.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/codewithyasho/yt-rag" target="_blank" rel="noopener"
+                  class="chip-link">GitHub ↗</a>
+                <a href="https://yt-rag.streamlit.app/" target="_blank" rel="noopener"
+                  class="chip-link chip-link-accent">Live Demo ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 13: AI-Powered Software Builder -->
+          <article class="project-card" data-category="agents tools">
+            <a href="https://github.com/codewithyasho/Software_Agent" target="_blank" rel="noopener"
+              class="project-thumb">
+              <img src="images/project_3.png" alt="AI-Powered Software Builder" loading="lazy" />
+            </a>
+            <div class="project-body">
+              <span class="project-tag">Agentic AI · Code Generation</span>
+              <h2 class="project-title">
+                <a href="https://github.com/codewithyasho/Software_Agent" target="_blank" rel="noopener">AI-Powered
+                  Software Builder</a>
+              </h2>
+              <p class="project-desc">
+                Software that builds software—describe what you want to build, and watch the AI plan, architect, and
+                write your complete project structure.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/codewithyasho/Software_Agent" target="_blank" rel="noopener"
+                  class="chip-link">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 14: Document Summarizer and QnA -->
+          <article class="project-card" data-category="rag live">
+            <a href="https://github.com/codewithyasho/docs-summarizer" target="_blank" rel="noopener"
+              class="project-thumb">
+              <img src="images/project_11.png" alt="Document Summarizer and QnA" loading="lazy" />
+            </a>
+            <div class="project-body">
+              <span class="project-tag">RAG &amp; Docs · Groq + FAISS</span>
+              <h2 class="project-title">
+                <a href="https://github.com/codewithyasho/docs-summarizer" target="_blank" rel="noopener">Document
+                  Summarizer and QnA</a>
+              </h2>
+              <p class="project-desc">
+                Intelligent document processing application leveraging LangChain, Groq LLM, and FAISS vector store for
+                PDF summarization and question-answering.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/codewithyasho/docs-summarizer" target="_blank" rel="noopener"
+                  class="chip-link">GitHub ↗</a>
+                <a href="https://docs-summarizer-qna.streamlit.app/" target="_blank" rel="noopener"
+                  class="chip-link chip-link-accent">Live Demo ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div id="projects-empty" class="empty-state">
+          No projects match your current search or filter. Try clearing the search box or switching to "All".
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4 class="footer-col-title">Work &amp; Writing</h4>
+          <ul class="footer-list">
+            <li><a href="projects.html">Projects <span class="footer-item-sub">Open-source</span></a></li>
+            <li><a href="experience.html">Experience <span class="footer-item-sub">Timeline</span></a></li>
+            <li><a href="skills.html">Skills <span class="footer-item-sub">AI &amp; Stack</span></a></li>
+            <li><a href="YASHODEEP_RESUME_NEW.pdf" target="_blank" rel="noopener">Resume <span class="footer-item-sub">PDF</span></a></li>
+            <li>
+              <a href="rss.xml" target="_blank" rel="noopener" class="footer-rss-link">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg>
+                <span>RSS Feed</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Flagship Projects</h4>
+          <ul class="footer-list">
+            <li><a href="https://github.com/codewithyasho/PolicyGPT" target="_blank" rel="noopener">PolicyGPT <span class="footer-item-sub">↗</span></a></li>
+            <li><a href="https://github.com/codewithyasho/AnuvadakAI-API" target="_blank" rel="noopener">Anuvadak AI <span class="footer-item-sub">↗</span></a></li>
+            <li><a href="https://github.com/codewithyasho/AiVERSE/" target="_blank" rel="noopener">AIVerse <span class="footer-item-sub">↗</span></a></li>
+            <li><a href="https://github.com/codewithyasho/RAGify-Docs" target="_blank" rel="noopener">RAGify Docs <span class="footer-item-sub">↗</span></a></li>
+            <li><a href="projects.html" class="footer-rss-link">View all 14 →</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Ecosystem</h4>
+          <ul class="footer-list">
+            <li><a href="https://github.com/codewithyasho/DBMA-Database-Management-Agent" target="_blank" rel="noopener">DBMA Agent <span class="footer-item-sub">↗</span></a></li>
+            <li><a href="https://github.com/codewithyasho/MeetingfulAI-GUI" target="_blank" rel="noopener">MeetingfulAI <span class="footer-item-sub">↗</span></a></li>
+            <li><a href="https://github.com/codewithyasho/AGENTIC_RAG_PIPELINE" target="_blank" rel="noopener">Agentic Voice RAG <span class="footer-item-sub">↗</span></a></li>
+            <li><a href="https://github.com/codewithyasho/OCR_RAG" target="_blank" rel="noopener">Handwritten OCR-RAG <span class="footer-item-sub">↗</span></a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-col-title">About &amp; Contact</h4>
+          <ul class="footer-list">
+            <li><a href="index.html">About Yashodeep</a></li>
+            <li><a href="contact.html">Contact &amp; Inquiries</a></li>
+            <li><a href="https://drive.google.com/file/d/1DZtT_vyEKuqteZjtRzQxUYUYYtHjIEVR/view?usp=sharing" target="_blank" rel="noopener">Resume (Google Drive) <span class="footer-item-sub">↗</span></a></li>
+            <li><a href="mailto:yashodeephundiwale@gmail.com">Email Me</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-meta-note">
+        Built and maintained by <strong>Yashodeep Hundiwale</strong> (<strong>yashodeep.me</strong>) · AI Engineer &amp; Computer Engineering Student · Pune, Maharashtra, India.
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="current-year">2026</span> Yashodeep Hundiwale.</span>
+        <div class="social-pills" aria-label="Footer social links">
+          <a href="https://github.com/codewithyasho" target="_blank" rel="noopener" class="social-pill">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.11.79-.25.79-.55v-2.14c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+            <span>GitHub</span>
+          </a>
+          <a href="https://www.linkedin.com/in/yashodeep-hundiwale-609029280/" target="_blank" rel="noopener" class="social-pill">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+            <span>LinkedIn</span>
+          </a>
+          <a href="https://x.com/Yashodeep_2006" target="_blank" rel="noopener" class="social-pill">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            <span>X</span>
+          </a>
+          <a href="https://www.instagram.com/yashodeep.me/" target="_blank" rel="noopener" class="social-pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            <span>Instagram</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/editorial.js"></script>
+</body>
+
+</html>

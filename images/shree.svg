@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 222 232" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="shreeGold" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#fff2bd" />
+      <stop offset="48%" stop-color="#ffbd39" />
+      <stop offset="100%" stop-color="#ea8c00" />
+    </linearGradient>
+  </defs>
+
+  <g fill="url(#shreeGold)">
+    <!-- Top Shirorekha (slanted calligraphic bar) -->
+    <path d="M 94 56 L 204 56 L 216 71 L 106 71 Z" />
+
+    <!-- Inner vertical stem with chisel-cut base -->
+    <path d="M 133 69 L 149 69 L 149 208 L 133 192 Z" />
+
+    <!-- Outer right vertical stem with chisel-cut base -->
+    <path d="M 168 69 L 184 69 L 184 208 L 168 192 Z" />
+
+    <!-- Top Matra arch (ी) -->
+    <path d="M 136 58 C 122 36, 118 12, 136 9 C 158 5, 186 22, 184 58 L 170 58 C 171 32, 152 19, 138 21 C 129 23, 131 39, 143 58 Z" />
+
+    <!-- Upper ribbon loop & stem bridge (श्र) with inner eye -->
+    <path fill-rule="evenodd" d="
+      M 135 112
+      C 114 112, 102 96, 100 72
+      C 99 50, 88 42, 78 46
+      C 67 50, 66 74, 72 96
+      C 78 118, 104 128, 135 128
+      Z
+      M 82 60
+      C 88 59, 91 72, 91 88
+      C 91 96, 86 98, 82 94
+      C 77 88, 76 62, 82 60
+      Z" />
+
+    <!-- Sweeping left swash tail with chisel-cut tip -->
+    <path d="M 86 102 C 66 118, 42 128, 14 128 L 8 147 C 46 147, 74 136, 98 118 Z" />
+
+    <!-- Lower-left tapered crescent leg -->
+    <path d="M 135 124 C 100 138, 76 172, 70 224 C 64 176, 74 136, 114 118 L 135 118 Z" />
+  </g>
+</svg>
